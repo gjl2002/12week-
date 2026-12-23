@@ -69,15 +69,15 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 8px 10px;
+      padding: 2px 1px;
     }
 
     .bento-strip {
       width: 100%;
-      max-width: 1440px;
+      max-width: none;
       display: grid;
-      grid-template-columns: minmax(220px, 1.02fr) minmax(380px, 1.88fr) minmax(220px, 1.05fr);
-      gap: 12px;
+      grid-template-columns: minmax(220px, 1.02fr) minmax(380px, 1.92fr) minmax(220px, 1.06fr);
+      gap: clamp(10px, 1vw, 16px);
       position: relative;
     }
 
@@ -155,7 +155,7 @@
     }
 
     .solar-wrap {
-      width: 112px;
+      width: clamp(112px, 11vw, 168px);
       flex-shrink: 0;
       display: flex;
       flex-direction: column;
@@ -238,7 +238,7 @@
 
     .sbar-well {
       width: 100%;
-      max-width: 16px;
+      max-width: clamp(16px, 1.6vw, 26px);
       height: 30px;
       border-radius: 99px;
       background: var(--wash);
@@ -468,13 +468,13 @@
       align-items: center;
       justify-content: center;
       z-index: 999;
-      padding: 8px 10px;
+      padding: 4px 1px;
     }
     .modal-backdrop.open { display: flex; }
 
     .modal {
       width: 100%;
-      max-width: 1120px;
+      max-width: 1440px;
       max-height: calc(100vh - 16px);
       overflow-y: auto;
       background: var(--modal-bg);
